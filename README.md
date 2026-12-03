@@ -5,7 +5,7 @@
 **Autor:** Lucas José da Silva
 **Tema:** 5 — Árvores AVL (fator de balanceamento, rotações simples e duplas e comparação com BST)
 
-🎥 **Vídeo:** [link do YouTube aqui]
+🎥 **Vídeo:** https://youtu.be/v0oaUaye-S4
 
 ---
 
